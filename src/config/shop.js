@@ -114,7 +114,7 @@ const shop = {
   /* ---------- Website / SEO ---------- */
   // TODO(owner): replace with the real website address after deployment
   // (used for canonical links and social-media share previews).
-  siteUrl: 'https://your-domain.com',
+  siteUrl: 'https://balajicrockeryshop.vercel.app',
   copyrightYear: 2026,
   seoKeywords: [
     'dona pattal Bilsanda',
